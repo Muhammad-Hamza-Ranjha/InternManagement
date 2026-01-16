@@ -1,0 +1,17 @@
+{
+    "name": "intern-management-system",
+    "version": "1.0.0",
+    "description": "Root package to manage backend and frontend",
+    "scripts": {
+        "dev": "cd backend && npm run dev",
+        "start": "cd frontend && npm start",
+        "seed": "cd backend && node src/seed.js",
+        "install:all": "cd backend && npm install && cd ../frontend && npm install"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "mongodb": "^7.0.0"
+    }
+}
